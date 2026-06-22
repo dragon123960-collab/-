@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 命运之书",
+  "description": "基于数字理象学与九野数合的占卜应用。输入两个吉数，结合当前时辰，开启命运之书，展示卦象、卦辞及五行走向。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
